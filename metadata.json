@@ -1,0 +1,5 @@
+{
+  "name": "AI Meeting Scheduler",
+  "description": "An intelligent web application to generate sequential meeting schedules for buyers and sellers. Users can input lists of companies, and the app produces optimized, conflict-free schedules for each participant, ready for export.",
+  "requestFramePermissions": []
+}
